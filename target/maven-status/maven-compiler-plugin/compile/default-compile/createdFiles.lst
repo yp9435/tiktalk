@@ -1,0 +1,7 @@
+com\example\ChatApp\ChatAppApplication.class
+com\example\ChatApp\model\ChatMessage$ChatMessageBuilder.class
+com\example\ChatApp\listener\WebSocketEventListener.class
+com\example\ChatApp\model\ChatMessage.class
+com\example\ChatApp\config\WebSocketConfig.class
+com\example\ChatApp\controller\ChatController.class
+com\example\ChatApp\model\ChatMessage$MessageType.class
